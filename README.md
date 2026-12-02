@@ -5,13 +5,12 @@
 <!-- omit in toc -->
 # Train LLM From Scratch
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Contributions](https://img.shields.io/badge/Contributions-Welcome-blue) [![Docs](https://img.shields.io/badge/Docs-Available-success)](https://fareedkhan-dev.github.io/train-llm-from-scratch/)
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Contributions](https://img.shields.io/badge/Contributions-Welcome-blue) [![Docs](https://img.shields.io/badge/Docs-Available-success)](docs/README.md)
 
-**I am Looking for a PhD position in AI**. [GitHub](https://github.com/FareedKhan-dev)
 
 </div>
 
-I implemented a transformer model from scratch using PyTorch, based on the paper [Attention is All You Need](https://arxiv.org/abs/1706.03762). You can use my scripts to train your own **billion** or **million** parameter LLM using a single GPU.
+This repository implements a transformer model from scratch using PyTorch, based on the paper [Attention is All You Need](https://arxiv.org/abs/1706.03762). You can use the scripts to train your own **billion** or **million** parameter LLM using a single GPU.
 
 This started as a pretraining tutorial. It now goes all the way from raw text to an aligned, reasoning style model, with every algorithm hand written in plain PyTorch (no `trl`, no `peft`, no `transformers`). The whole journey is one idea repeated: turn text into numbers, predict the next token, then keep changing the data and the loss until the model does what we want.
 
@@ -112,8 +111,8 @@ If a large config runs out of memory, the pretraining script has opt-in flags (`
 Clone the repository and install it in editable mode. The editable install puts `config`, `src`, `data_loader`, and `ui` on your import path, so you do not need to set `PYTHONPATH` by hand anymore:
 
 ```bash
-git clone https://github.com/FareedKhan-dev/train-llm-from-scratch.git
-cd train-llm-from-scratch
+git clone https://github.com/apple-star18/train-llm.git
+cd train-llm
 pip install -e .
 ```
 
@@ -718,9 +717,9 @@ It has one page per stage (Data, Pretrain, SFT, Reward, DPO, PPO, GRPO, Evaluate
 
 ## The Documentation Site
 
-Every stage has a deeper write-up, with the theory, the diagram, the real code, and what each metric means, on the documentation site:
+Every stage has a deeper write-up, with the theory, the diagram, the real code, and what each metric means, in the documentation:
 
-**https://fareedkhan-dev.github.io/train-llm-from-scratch/**
+**[Read the documentation](docs/README.md)**
 
 To run it locally:
 
@@ -755,8 +754,7 @@ If you want to go deeper on any single stage, the documentation site has a focus
 
 <hr>
 
-Wanna chat on something? [My Linkedin](https://www.linkedin.com/in/fareed-khan-dev/)
 
 ## Star History
 
-[![](https://api.star-history.com/svg?repos=FareedKhan-dev/train-llm-from-scratch&type=Date)](https://star-history.com/#FareedKhan-dev/train-llm-from-scratch&Date)
+[![](https://api.star-history.com/svg?repos=apple-star18/train-llm&type=Date)](https://star-history.com/#apple-star18/train-llm&Date)
